@@ -1,0 +1,11 @@
+spring:
+  profiles:
+    active: dev
+  config:
+    import: optional:config/application-${spring.profiles.active}.yml
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
